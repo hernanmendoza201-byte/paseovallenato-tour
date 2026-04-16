@@ -1,0 +1,118 @@
+atento, vamos a aplicar unos cambios y el tema que te había comentado de los nuevos id especiales que deben estar ocultos y solo accesibles por medio de la nueva etiqueta  especial. en principio son 3 los nuevos id, créalos en base a la plantilla clasica y luego aplicas los cambios correspondientes, esto para que concerven similitud. hay un problema principal y es que se necesita que el id de estos especiales sean diferentes ya que si se añaden mas id normales habra un salto brusco entre ids a medida que se añadan mas en una o en otra, por lo que se necesita un identificador unico para que empiecen por el 1 y no que sigan desde el que seria el 19 del clasico. lo ideal seria que se aplicara pestañas clickeables con los nombres de "principales" al que le perteneceria la etiqueta de grupo "clasico" en el que van los id actuales del id 1 al id 18, la otra pestaña seria de nombre "servicios extra" al que le pertenece la etiqueta de grupo "estras" en el que van los nuevos id  del 1 al 3 que se van a añadir.
+(
+en id 18 grupo "clasico" de etiqueta city "circuitos" y de titulo de cuadro "Paseovallenato/Sonesta" coloca la que seria la imagen de portada de cuadro1:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_CunaDeAcordeones_PiezasDigitales_RedesStorie_1080x1920_AF), el id 18 es algo especial ya que no lleva precio ni incluye, horario, opcionales ni recorrido, ya que solo expone tres imágenes que ya contienen este contenido y la informacion del destino que en este caso deberia decir algo como "Acerca de los Circuitos", las imágenes que estan aqui son: "De valledupar a Monpox", "Entre saberes, espiritualidad, ríos y café", "Cuna de Acordeones", en orden de 2:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_CunaDeAcordeones_PiezasDigitales_RedesStorie_1080x1920_AF), 3:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_EntreSaberes,Espirirtualidad,RiosyCaféCAFÉ_PiezasDigitales_RedesStorie_1080x1920_AF), 4:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_RutaMágica_PiezasDigitales_RedesStorie_1080x1920_AF) . en el "acerca del destino" pondras esto: (¡Bienvenido a una experiencia completa en el corazón del Caribe colombiano!
+
+Nos enorgullece presentar nuestro nuevo servicio de Hospedaje y Alojamiento Turístico, basado en convenios con nuestras empresas hoteleras y de alojamientos de nuestra región, diseñado especialmente para que tu estadía, sea tan mágica como los paisajes que te esperan. Desde acogedoras habitaciones con el calor caribeño hasta espacios pensados para el descanso, la comodidad y la conexión cultural, ahora ponemos en tus manos la experiencia turística completa: el destino, el recorrido y el hogar lejos de casa.)
+
+para no alargar inecesariamente el espacio, implementa un sistema de carrusel de imagenes, para que sepan que entan las demas imagenes deja en las esquinas un pequeño pedazito de la imagen siguiente y de lado izquiero la imagen anterior, que sean visibles las flechas para pasar de uno a otro. te repito cuales son las imagenes: 2:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_CunaDeAcordeones_PiezasDigitales_RedesStorie_1080x1920_AF).
+3:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_EntreSaberes,Espirirtualidad,RiosyCaféCAFÉ_PiezasDigitales_RedesStorie_1080x1920_AF).
+4:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_RutaMágica_PiezasDigitales_RedesStorie_1080x1920_AF).
+
+sigue la estructura normal de informacion del destino y luego las imagnes, aclaro para evitar errores.
+
+)
+(
+aparte en el nuevo id 1 de grupo "extras" de etiqueta city "Hoteles", su titulo de cuadro seria "Hoteles",la imagen de portada de cuadro que lleva esta seria la numero 5:(king_doble_b60b272863),  se construye con diferencias notables, en principio me gustaria que se aplicara un sistema de pestañas clicleables con la diferencia de este contenga todo el div de container del contenido, teniendo dentro todos los cuadros de informacion y el de precios, para alternar integramente entre la infromacion del 1 y el 2. se contruye bajo la base de la plantilla clasica con unas modificacion mayores ya que hay dos servios por lo que el "acerca del destino" pasa a ser "Acerca del Hotel" y esta es la informacion:
+
+HOTEL SONESTA
+1 habitacion
+
+1: 429.950
+2: 460.350
+3: 575.900
+
+niños de 5-12 años: 82.800
+
+incluye.
+alojamiento
+seguro hotelero +iva19%
+desayuno
+wifi
+parqueadero
+gym
+psina
+.
+
+HOTEL SICARARE
+
+1: 266.000
+2: 348.600
+3: 424.650
+
+niños de 6 en adelante: 89.150
+
+incluye 
+alojamiento
+seguro hotelero +iva19%
+desayuno
+wifi
+parqueadero
+psina
+.
+
+antes de cada descripcion coloca una imagen centrada que es el logro representativo, ya que despues de esta informacion hay que colcar un carrusel de imagenes, esto es con los dos, te dare el nombre de ellos: sonesta, logo: 6:(logo_rebranding_sonesta_valledupar_negativo_8547c980be), carrusel: 7:(king_doble_b60b272863), 8:(Piscina_01_388fe8f392), 9:(Sonesta_Valledupar_Desyuno_y_Lobby_018_e68f5dd3ff), 10:(Sonesta_Valledupar_Restaurante_007_b2530a8e00)
+
+sicarare, logo: 11:(svgviewer-png-output), carrusel: 12:(FT_HSIC_Galeria-FachadaV2), 13:(FT_HSIC_Galeria-FachadaV3), 14:(FT_HSIC_Galeria-Piscina), 15:(FT_HSIC_Galeria-Rest)
+.
+te explico un detalle, los precios que se muestran son de el numero de personas en una sola habitacion, aparte el tema del precio de los niños de edad a edad creo que deberia ir como una etiqueta informativa debajo del carrucel de los precios ya que es un dato aparte que se añade a los precios normales, aclaro para evitar errores.
+)
+(
+en el nuevo id 2 de grupo "extras", etiqueta city "servicio", su titulo de cuadro seria "Transporte", la imagen de portada de cuadro seria la 16:(DSC03906-scaled-1-1536x898) y  se construye bajo la base de la plantilla clasica pero sin "precio" y solo la descripcion ya que no hay mas informacion de descripcion, coloca la siguiente informacion: (
+Transfer Diurnos y nocturnos: Aeropuerto – Hotel – Aeropuerto
+
+Transportes: Individual, grupal y corporativo
+
+Traslados por el caribe colombiano: Valledupar, Riohacha, Santa Marta, Mompox, Barranquilla, Cartagena, Sincelejo, Montería.
+)
+(
+en el nuevo id 3 de grupo "extras", etiqueta de city "temporada" su titulo de cuadro seria "Salidas Progamadas" y su imagen de portada de cuadro seria la 17:(20240412_104137)  se construye diferente ya que no hay ningun tipo de informacion aparte de las imagenes por lo que no es necesario tener los cuadros de informacion, las imagenes que van aqui serian las 18:(valle ritmo y raices 234ldpi) que seria (semana santa valledupar historico y religioso) y 19:(valle ritmo y raices 234ldpi) que seria (valledupar ritmo y raices)
+)
+.
+
+
+para asegurarme de evitar errores te dare entre parentecis el nombre de archivo de la imagen correspondiente a cada uno.
+
+en cada uno de los nuevos id aunque no tengan informacion de ningun tipo o no lleven informacion de precio deja el cuado de precios solo con el boton de link para reservar y la etiqueta de consultar precios.
+
+tambien aparte me gustaria que colocaras lo que seria el id 19 de grupo "clasico" pero para que sea el nuevo "proximamente" para tener siempre un bloque listo para editar, igualmente agreges un bloque de "proximamente" en el nuevo grupo de "estras".
+
+un detalle menor que me gustaria corregir es el texto h1 del inicio que dice "Portafolio turístico" la t tendria que ser mayuscula siendo "Turístico", solo ese pequeño detalle. 
+
+te hago lista de las imanes que presuntamente estan subidas en ese orden pero por seguridad y para evitar errores tiene sus nombres de archivo al lado entre parentecis:
+1:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_CunaDeAcordeones_PiezasDigitales_RedesStorie_1080x1920_AF)
+
+2:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_CunaDeAcordeones_PiezasDigitales_RedesStorie_1080x1920_AF).
+
+3:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_EntreSaberes,Espirirtualidad,RiosyCaféCAFÉ_PiezasDigitales_RedesStorie_1080x1920_AF).
+
+4:(251010_SonestaValledupar_SonestaValledupar_PaquetesTurísticos_RutaMágica_PiezasDigitales_RedesStorie_1080x1920_AF).
+
+5:(king_doble_b60b272863).
+
+6:(logo_rebranding_sonesta_valledupar_negativo_8547c980be).
+
+7:(king_doble_b60b272863).
+
+8:(Piscina_01_388fe8f392).
+
+9:(Sonesta_Valledupar_Desyuno_y_Lobby_018_e68f5dd3ff).
+
+10:(Sonesta_Valledupar_Restaurante_007_b2530a8e00).
+
+11:(svgviewer-png-output).
+
+12:(FT_HSIC_Galeria-FachadaV2).
+
+13:(FT_HSIC_Galeria-FachadaV3).
+
+14:(FT_HSIC_Galeria-Piscina).
+
+15:(FT_HSIC_Galeria-Rest).
+
+16:(DSC03906-scaled-1-1536x898).
+
+17:(20240412_104137).
+
+18:(valle ritmo y raices 234ldpi).
+
+19:(valle ritmo y raices 234ldpi).
